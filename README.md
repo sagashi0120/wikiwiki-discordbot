@@ -1,1 +1,3 @@
-# wikiwiki-discordbot
+# WikiWiki Discord BOT
+WikiWiki用Discord Botです。
+v0.6.0 beta
